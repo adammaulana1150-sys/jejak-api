@@ -1,0 +1,151 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796963034
+::res://addons/::1796947344
+::res://addons/godot_mcp/::1796947345
+command_router.gd::GDScript::9048204291188493826::1796947215::0::1::::<>Node<><>0<>1<><>::
+plugin.cfg::TextFile::-1::1796947215::0::1::::<><><>0<>0<><>::
+plugin.gd::GDScript::2451939689035005498::1796947215::0::1::::<>EditorPlugin<><>0<>1<><>::
+websocket_client.gd::GDScript::4994734025428446029::1796947215::0::1::::<>Node<><>0<>1<><>::
+::res://addons/godot_mcp/commands/::1796947345
+analysis_commands.gd::GDScript::4079722070212383871::1796947215::0::1::::<>Node<><>0<>1<><>::
+android_commands.gd::GDScript::6136677909995379444::1796947215::0::1::::<>Node<><>0<>1<><>::
+animation_commands.gd::GDScript::5149259317557710092::1796947215::0::1::::<>Node<><>0<>1<><>::
+animation_tree_commands.gd::GDScript::7606524405446951345::1796947215::0::1::::<>Node<><>0<>1<><>::
+audio_commands.gd::GDScript::4206347331110555070::1796947215::0::1::::<>Node<><>0<>1<><>::
+base_commands.gd::GDScript::4024273121885064418::1796947215::0::1::::MCPBaseCommands<>Node<><>0<>1<><>::
+batch_commands.gd::GDScript::4133164681612736970::1796947215::0::1::::<>Node<><>0<>1<><>::
+editor_commands.gd::GDScript::8093217609985634505::1796947215::0::1::::<>Node<><>0<>1<><>::
+export_commands.gd::GDScript::6218419790109491165::1796947215::0::1::::<>Node<><>0<>1<><>::
+input_commands.gd::GDScript::4325485175762037965::1796947215::0::1::::<>Node<><>0<>1<><>::
+navigation_commands.gd::GDScript::4425532017695775086::1796947215::0::1::::<>Node<><>0<>1<><>::
+node_commands.gd::GDScript::3289098416532084331::1796947215::0::1::::<>Node<><>0<>1<><>::
+particle_commands.gd::GDScript::5604693039806031287::1796947215::0::1::::<>Node<><>0<>1<><>::
+physics_commands.gd::GDScript::6461095311036658809::1796947215::0::1::::<>Node<><>0<>1<><>::
+profiling_commands.gd::GDScript::7598750610811429873::1796947215::0::1::::<>Node<><>0<>1<><>::
+project_commands.gd::GDScript::3596972242119965500::1796947215::0::1::::<>Node<><>0<>1<><>::
+resource_commands.gd::GDScript::6627206991067609736::1796947215::0::1::::<>Node<><>0<>1<><>::
+runtime_commands.gd::GDScript::1851475420883204315::1796947215::0::1::::<>Node<><>0<>1<><>::
+scene_3d_commands.gd::GDScript::8225264132422825915::1796947215::0::1::::<>Node<><>0<>1<><>::
+scene_commands.gd::GDScript::8850087875846508817::1796947215::0::1::::<>Node<><>0<>1<><>::
+script_commands.gd::GDScript::7740938236045331672::1796947215::0::1::::<>Node<><>0<>1<><>::
+shader_commands.gd::GDScript::9013886058111480720::1796947215::0::1::::<>Node<><>0<>1<><>::
+test_commands.gd::GDScript::1478784323554842581::1796947215::0::1::::<>Node<><>0<>1<><>::
+theme_commands.gd::GDScript::6239467912989819835::1796947215::0::1::::<>Node<><>0<>1<><>::
+tilemap_commands.gd::GDScript::6723275553343083806::1796947215::0::1::::<>Node<><>0<>1<><>::
+::res://addons/godot_mcp/services/::1796947345
+mcp_input_bridge.gd::GDScript::5619952856273540067::1796947215::0::1::::<>Node<><>0<>0<><>::
+mcp_runtime_bridge.gd::GDScript::2628709689051878200::1796947215::0::1::::<>Node<><>0<>0<><>::
+mcp_screenshot_bridge.gd::GDScript::6024155924152197389::1796947215::0::1::::<>Node<><>0<>0<><>::
+::res://addons/godot_mcp/utils/::1796947345
+node_utils.gd::GDScript::7738961758879386111::1796947215::0::1::::MCPNodeUtils<>RefCounted<><>0<>1<><>::
+resource_utils.gd::GDScript::1505840376148340419::1796947215::0::1::::MCPResourceUtils<>RefCounted<><>0<>1<><>::
+type_parser.gd::GDScript::8020590386203983763::1796947215::0::1::::MCPTypeParser<>RefCounted<><>0<>1<><>::
+::res://audio/::1796963034
+::res://audio/sfx/::1796963034
+bush.mp3::AudioStreamMP3::7572569428558428431::1795927159::1796963034::1::::<><><>0<>0<>315fe059b56dd5efb2b817875883a234<>res://.godot/imported/bush.mp3-fdec498af609f2d76c056e4c6fba0942.mp3str::
+chase.mp3::AudioStreamMP3::1053666651543906633::1795927159::1796963034::1::::<><><>0<>0<>96663d698b4c6d3086cd9f9931b140fe<>res://.godot/imported/chase.mp3-d5a9b1965c39b19030d5accd6bfa896b.mp3str::
+click.mp3::AudioStreamMP3::2223258109818320504::1795927159::1796963034::1::::<><><>0<>0<>8ff8987aaac1c1a048d7956fb8522b90<>res://.godot/imported/click.mp3-cf6c8492a032b9aef3228b001867d8ca.mp3str::
+clicking.mp3 (not recommend)_.mp3::AudioStreamMP3::4773058347826088617::1795927159::1796963034::1::::<><><>0<>0<>c6fce4208b43ecf7750009d18ddd6b22<>res://.godot/imported/clicking.mp3 (not recommend)_.mp3-6a813cbf8a6c328af701707a15ab475e.mp3str::
+foot-step.mp3::AudioStreamMP3::4675015190805249924::1795927159::1796963034::1::::<><><>0<>0<>f4a2111467c765d9d37e6fa48a742b7e<>res://.godot/imported/foot-step.mp3-f1a3ffb5959c750ed1f7c8162c5dbf78.mp3str::
+forest ambience.mp3::AudioStreamMP3::6578838117978834584::1795927159::1796963034::1::::<><><>0<>0<>67b061cb81e6f0116f5ece311a3fee38<>res://.godot/imported/forest ambience.mp3-3b9c85c300a0d620f3e0430c94b519aa.mp3str::
+grass 2.mp3 (long)_.mp3::AudioStreamMP3::6481946162746699996::1795927159::1796963034::1::::<><><>0<>0<>84632423cf6f2861e05139f757f23e43<>res://.godot/imported/grass 2.mp3 (long)_.mp3-d6228c9617347d2cbecefd0b6906eb8b.mp3str::
+grass.mp3 (long)_.mp3::AudioStreamMP3::2212655055840634252::1795927159::1796963034::1::::<><><>0<>0<>33bdd4bb893bb64f8d3f60fd832c6ae3<>res://.godot/imported/grass.mp3 (long)_.mp3-98b7db9b28225148fc5db8b67985eed1.mp3str::
+kebakran hutan.mp3::AudioStreamMP3::2465773276566145609::1795927159::1796963034::1::::<><><>0<>0<>1f1a684816ffe6fb8575a22ad27b39b4<>res://.godot/imported/kebakran hutan.mp3-a2f23cfd35640349169d01cd5aae2630.mp3str::
+open letter(1).mp3::AudioStreamMP3::687148278647368193::1795927159::1796963034::1::::<><><>0<>0<>75fd6eec13ebea026af0e83b0ae4ef55<>res://.godot/imported/open letter(1).mp3-a2f365f4c67b1d586af7d1be8b0dea16.mp3str::
+open letter.mp3::AudioStreamMP3::6245341414923523042::1795927159::1796963034::1::::<><><>0<>0<>672bc6b1220ef12e84ecee68c311b187<>res://.godot/imported/open letter.mp3-941c793f118160f1982e1c5916876096.mp3str::
+play button1.mp3::AudioStreamMP3::7285986099720056144::1795927159::1796963034::1::::<><><>0<>0<>4fcd76aeb711cbff541c96cf46d45e20<>res://.godot/imported/play button1.mp3-a207c40ea26ec5f411e773db9d01c2f0.mp3str::
+play button2.mp3::AudioStreamMP3::8940021142177123005::1795927159::1796963034::1::::<><><>0<>0<>e716d089725f962232f0f7f73bad5aee<>res://.godot/imported/play button2.mp3-d9d1f10917589ae9684b0c497eaf50ed.mp3str::
+police fix.mp3::AudioStreamMP3::3499490857591119557::1795864802::1796963034::1::::<><><>0<>0<>d506dbf0bc8860a163bcf84a05beedc9<>res://.godot/imported/police fix.mp3-d567d19cf9b516f0bd1165226e30ac9c.mp3str::
+quest baru2.mp3::AudioStreamMP3::5195019936992786267::1795927159::1796963034::1::::<><><>0<>0<>6796b2726d51f4feb42abd0d9a6f8979<>res://.godot/imported/quest baru2.mp3-3f41935f8187db5e6ebe9070bf97c58b.mp3str::
+quest baru.mp3::AudioStreamMP3::8712683851648319418::1795927159::1796963034::1::::<><><>0<>0<>d4d4953268bfb13ca2047910ada0b29a<>res://.godot/imported/quest baru.mp3-82f7ac54670f239b461f5a5dba9d629e.mp3str::
+quest complete 3.mp3::AudioStreamMP3::3559759969660070928::1795927159::1796963034::1::::<><><>0<>0<>bf8634a7b46dc84a0d4d7faae3140682<>res://.godot/imported/quest complete 3.mp3-0223205b7702f2ac51b6a26f7201592a.mp3str::
+quest selesai.mp3::AudioStreamMP3::8496241434356704999::1795927159::1796963034::1::::<><><>0<>0<>0716e9d6100e5de4547934db6fcb9366<>res://.godot/imported/quest selesai.mp3-07ff4664f9a157b0cca89e6a8b04eaef.mp3str::
+running in grass.mp3::AudioStreamMP3::7094689478086703495::1795927159::1796963034::1::::<><><>0<>0<>58b8b9a9312dd95600f12e88dfa68516<>res://.godot/imported/running in grass.mp3-cb2c7740ec5c52a577b4561b6524eb0e.mp3str::
+running on dirt.mp3::AudioStreamMP3::3030933744441512627::1795927159::1796963034::1::::<><><>0<>0<>35c4795a4f68da46be0d913faa669182<>res://.godot/imported/running on dirt.mp3-eb7bbd3a21e815a6b80851b794c35710.mp3str::
+sirine polisi.mp3::AudioStreamMP3::8904004319308710147::1795927159::1796963034::1::::<><><>0<>0<>8eb74fab1e76473226da3e2f4560dbd5<>res://.godot/imported/sirine polisi.mp3-0b37ecf759761acbc621217aae6b9e62.mp3str::
+sungai.mp3::AudioStreamMP3::6845435237882301003::1795927159::1796963034::1::::<><><>0<>0<>50ab8e5b17090bfae41d9d7e63b59510<>res://.godot/imported/sungai.mp3-b598858e359d72ab030c5fc7f83dc6dc.mp3str::
+tikus2.mp3::AudioStreamMP3::4974818211083775867::1795927159::1796963034::1::::<><><>0<>0<>f5408d07ce6be4b757f69f480fbf8051<>res://.godot/imported/tikus2.mp3-704a914cb40ba42b2eda9d93becd3a72.mp3str::
+tikus.mp3::AudioStreamMP3::8695460021519836151::1795927159::1796963034::1::::<><><>0<>0<>e6fbee5da1311b2ec8be8db7063d4cce<>res://.godot/imported/tikus.mp3-c3017aa5ad96942ecf5f42656038fa0b.mp3str::
+::res://scenes/::1796962958
+game_3d.tscn::PackedScene::2227260180784298830::1796958583::0::1::::<><><>0<>0<><>::
+main_menu.tscn::PackedScene::8362277130762694903::1796962958::0::1::::<><><>0<>0<><>::uid://d4linipevtrjy::::res://script/menu.gd<>uid://fnyhtydckq1v::::res://UI_UX/bg3.png<>uid://c2ychl2ef43e::::res://UI_UX/targa(font)/Targa MS Hand.ttf<>uid://duwngmfob1378::::res://UI_UX/logo.png
+::res://script/::1796961960
+game.gd::GDScript::8330618485312953513::1796947924::0::1::::<>Node<><>0<>0<><>::
+menu.gd::GDScript::9217956066709234102::1796962054::0::1::::<>Control<><>0<>0<><>::
+::res://UI_UX/::1796962449
+bg3.png::CompressedTexture2D::379251872535018521::1796962433::1796962449::1::::<><><>0<>0<>d7970d6ea284bf2eafb66da577e2d3b9<>res://.godot/imported/bg3.png-9e4b022972797b25877050849438f1f8.ctex::
+bg.png::CompressedTexture2D::8309809101838492820::1795936822::1796958948::1::::<><><>0<>0<>a6ff8383619678b4b4ad3e0fc68c8821<>res://.godot/imported/bg.png-e2bbf2efca11d84c837a2820bcc1d354.ctex::
+box dialog kanan.png::CompressedTexture2D::190155798393750445::1795927167::1796958949::1::::<><><>0<>0<>305d1420a4934f0d21d058f074c93e58<>res://.godot/imported/box dialog kanan.png-2c0fd77bfe02294fc8a74ed596c92f47.ctex::
+box dialog kiri.png::CompressedTexture2D::3025102913661521874::1795927167::1796958949::1::::<><><>0<>0<>f2837b11f9ed6459ebe954228ca9cd99<>res://.godot/imported/box dialog kiri.png-fa8e5c92a0d0b6d892b483ce6d464f51.ctex::
+logo.png::CompressedTexture2D::8609255908741370801::1795927167::1796958948::1::::<><><>0<>0<>966f8fa4c0fd58c4932ae1f08247f610<>res://.godot/imported/logo.png-7a30e27cc24d3594f8537664ba739fbd.ctex::
+menu bg.jpeg::CompressedTexture2D::7111665308145211728::1795936543::1796958948::1::::<><><>0<>0<>4978905d21bc3ffc81f94892372212cd<>res://.godot/imported/menu bg.jpeg-7a435f29fe7f9cf35b08472bbaefb5f7.ctex::
+polisi.png::CompressedTexture2D::8010570642377772768::1795927167::1796958948::1::::<><><>0<>0<>0993adfb1a631d7b64458619bea05990<>res://.godot/imported/polisi.png-44a8790456544f47e214121062007ee4.ctex::
+sawit.png::CompressedTexture2D::8695854323790027936::1795927167::1796958948::1::::<><><>0<>0<>e5bf24c36bc84da218be1e01d0004ea7<>res://.godot/imported/sawit.png-df186dd19c89f768a61090937f02f66f.ctex::
+::res://UI_UX/bhs indonesia/::1796958949
+keluar.png::CompressedTexture2D::4668862408049177797::1795927167::1796958949::1::::<><><>0<>0<>3f9f2cea6f70b5da4439ce51b8023f5d<>res://.godot/imported/keluar.png-b26f42938bccf2f83c05f0e571584633.ctex::
+Misi.png::CompressedTexture2D::8748714891545467385::1795927167::1796958949::1::::<><><>0<>0<>9b25587437aa24befb6758f05c190dd0<>res://.godot/imported/Misi.png-0e6ab006baf0f55b0730b92b86d885d9.ctex::
+mulai.png::CompressedTexture2D::1837551082357800594::1795927167::1796958949::1::::<><><>0<>0<>158ab33d0575226375ae89c55b12b539<>res://.godot/imported/mulai.png-dbd8dd407daed0c728b863847e7525e6.ctex::
+pengaturan.png::CompressedTexture2D::1633179117961214645::1795927167::1796958949::1::::<><><>0<>0<>adcf6987975e6519aec118338a44d1b8<>res://.godot/imported/pengaturan.png-afcdd80e0c69a5d8280a31ddfe550fa2.ctex::
+::res://UI_UX/bhs indonesia/Menu/::1796958949
+keluar.png::CompressedTexture2D::8116179462392473829::1794734288::1796958949::1::::<><><>0<>0<>99c166ca31273bfe95adb3fa81e1be8e<>res://.godot/imported/keluar.png-948e0e63776c46d2b5b46c06b998b652.ctex::
+mulai.png::CompressedTexture2D::638040106151518799::1794734288::1796958949::1::::<><><>0<>0<>b92c13ba2ab771a09555661cb1e8d41e<>res://.godot/imported/mulai.png-dd8eb999420d9f33ce37e30681936c5c.ctex::
+pengaturan.png::CompressedTexture2D::314109503341954030::1794734288::1796958948::1::::<><><>0<>0<>7be64c5e7658dfa750c2b527225c9b6b<>res://.godot/imported/pengaturan.png-bcdb5f2ff24e1499260709cb5652ad70.ctex::
+::res://UI_UX/bhs indonesia/pengaturan/::1796958950
+bahasa.png::CompressedTexture2D::5311082947866731077::1795927167::1796958948::1::::<><><>0<>0<>7a41c26aa6fed146a23d4f44cb897971<>res://.godot/imported/bahasa.png-615bde14531b985401ae24f0b24046f0.ctex::
+box pengaturan.png::CompressedTexture2D::7601451394511321194::1795927167::1796958950::1::::<><><>0<>0<>a20c2a0668f92766703fa35f4985d532<>res://.godot/imported/box pengaturan.png-24fac62f314e76a91efa0643a64a0fa2.ctex::
+pengaturan kembali.png::CompressedTexture2D::3251231681024275880::1795927167::1796958949::1::::<><><>0<>0<>687165f63257a27c4ae7255fbff54678<>res://.godot/imported/pengaturan kembali.png-bd15a27607191a574c8add0576695d8c.ctex::
+suara.png::CompressedTexture2D::3442653360143692745::1795927167::1796958949::1::::<><><>0<>0<>0540db06c27fc7efb314087f8a0e9711<>res://.godot/imported/suara.png-01e439fd570700a272277a3f403aba6e.ctex::
+::res://UI_UX/bhs inggris/::1796958949
+quest.png::CompressedTexture2D::6343499455353883596::1795927167::1796958949::1::::<><><>0<>0<>95535f6d039497316414b95f42a6f61c<>res://.godot/imported/quest.png-08581adcaf99e33f119175930a8bc329.ctex::
+quit.png::CompressedTexture2D::4093607626532579439::1795927167::1796958949::1::::<><><>0<>0<>aad63c74c9b7a047a0952e2a07fe9caa<>res://.godot/imported/quit.png-fc3d9b4df8ff7e87611f3b22d92104bb.ctex::
+settings.png::CompressedTexture2D::6333945546307239885::1795927167::1796958949::1::::<><><>0<>0<>154ad995e6580f5bcdd62459e71f68f5<>res://.godot/imported/settings.png-460ca0b4c5ebb2fd3d97eefe6e6952cf.ctex::
+start.png::CompressedTexture2D::7251765319016226653::1795927167::1796958949::1::::<><><>0<>0<>7dbf78421075c03e7562f4d7f45fcc5b<>res://.godot/imported/start.png-7154716acad46b157f044b3aedf5b6a0.ctex::
+::res://UI_UX/bhs inggris/settings/::1796958950
+back (settings).png::CompressedTexture2D::3776697216320578060::1795927167::1796958949::1::::<><><>0<>0<>a6556d1f451f4c014a60ba738e91b19c<>res://.godot/imported/back (settings).png-e76109d6f234be8aa4147de6ec74c3da.ctex::
+box settings.png::CompressedTexture2D::7980892262482526525::1795927167::1796958950::1::::<><><>0<>0<>2da824bb0323941864961fe17e90b552<>res://.godot/imported/box settings.png-4d4a53f31728b7e8b28238be87668773.ctex::
+languange.png::CompressedTexture2D::3996150961043685032::1795927167::1796958949::1::::<><><>0<>0<>a0007986f80b3e7f1bf1d1641c7cbec4<>res://.godot/imported/languange.png-bd5fd82f9358484ef0bb05650b297706.ctex::
+volume.png::CompressedTexture2D::7069502817153574989::1795927167::1796958949::1::::<><><>0<>0<>12c99740ad033676a5a6d498d278f195<>res://.godot/imported/volume.png-60ba20f758c1dc8ddb2bca18b1ca743e.ctex::
+::res://UI_UX/hints indo/::1796958950
+bakar.png::CompressedTexture2D::6106956744673541754::1795927167::1796958949::1::::<><><>0<>0<>e6bf0dfe1f50d543168da2b9618474d8<>res://.godot/imported/bakar.png-ec126949de59f2270526785d21697e63.ctex::
+bergerak.png::CompressedTexture2D::2306121371861220996::1795927167::1796958949::1::::<><><>0<>0<>4afd2ad2749350618767ed202122fc65<>res://.godot/imported/bergerak.png-a49c90f1b9d77c0bcec7aefb02445c73.ctex::
+Buka Menu.png::CompressedTexture2D::4666748993187592459::1795927167::1796958949::1::::<><><>0<>0<>b258329c93da0e701ca9968b00c5de92<>res://.godot/imported/Buka Menu.png-b0da1bc30d33d63043cafe339dea573c.ctex::
+Buka Surat.png::CompressedTexture2D::3277955139106936523::1795927167::1796958949::1::::<><><>0<>0<>39fdfca863186af8718d053500c549c2<>res://.godot/imported/Buka Surat.png-dc0760a21651eb7fe59e9cf4bea7b274.ctex::
+lari.png::CompressedTexture2D::8679880007409666851::1795927167::1796958949::1::::<><><>0<>0<>cf7e8c0827f9e8808e61eca2028dd36a<>res://.godot/imported/lari.png-1caccbc302f4621e3f407a11d0b3374d.ctex::
+memadamkan api.png::CompressedTexture2D::5974044391931274542::1795927167::1796958949::1::::<><><>0<>0<>46c65e970322489221baacf158278090<>res://.godot/imported/memadamkan api.png-59ed495c0ee25a3c56b8b032e07a837f.ctex::
+Membuka Box.png::CompressedTexture2D::8461854513682646446::1795927167::1796958949::1::::<><><>0<>0<>987e56b15837bedc63de3c7e873a245a<>res://.godot/imported/Membuka Box.png-c5442e017deb7cebd2b30ac59c6ec2d5.ctex::
+Membuka Dokumen.png::CompressedTexture2D::180136540305272928::1795927167::1796958949::1::::<><><>0<>0<>9329f228afc3c92415eda89eb7b70d8d<>res://.godot/imported/Membuka Dokumen.png-52169a768e4a126c5520d066151bee99.ctex::
+menanam.png::CompressedTexture2D::7403065151878088336::1795927167::1796958949::1::::<><><>0<>0<>ed233c2590c05e09bc6df4ed4d93ae8c<>res://.godot/imported/menanam.png-39c81690b6d1e4f7b462ba5e26c2b0e0.ctex::
+mencari.png::CompressedTexture2D::5689618896046250189::1795927167::1796958950::1::::<><><>0<>0<>fffb353b2ef45a4a0803dfb31cc1c4c6<>res://.godot/imported/mencari.png-fb6fafdbd56a72c62e4142fa5fe0b3fd.ctex::
+sembunyi.png::CompressedTexture2D::8459616450542230571::1795927167::1796958950::1::::<><><>0<>0<>688c9d94efe58ca9f46aa05e396363e3<>res://.godot/imported/sembunyi.png-b0246dee0bab3d37e2071445dc50823f.ctex::
+Tutup Menu.png::CompressedTexture2D::3063774083638260428::1795927167::1796958950::1::::<><><>0<>0<>64a1a269159f88d6fffe5e4a1e4e2bad<>res://.godot/imported/Tutup Menu.png-caf4497a4cb6df9b1b6ebd075602ae0b.ctex::
+::res://UI_UX/hints inggris/::1796958947
+burn.png::CompressedTexture2D::7445223042510774362::1795927167::1796958947::1::::<><><>0<>0<>69558360746e45920e1dfab707f2b350<>res://.godot/imported/burn.png-27e733f4a0f27efb193be698f8601281.ctex::
+Close.png::CompressedTexture2D::3213748627892916327::1795927167::1796958947::1::::<><><>0<>0<>c51e05fc4faa00936236cce377272096<>res://.godot/imported/Close.png-abae4ea3f4fa142e151e47d71e6b3755.ctex::
+extinguish(padam).png::CompressedTexture2D::1110840746333146398::1795927167::1796958947::1::::<><><>0<>0<>c5dfc3846502d635c166351891a28dda<>res://.godot/imported/extinguish(padam).png-83ee347bd273e0e8f47605bcd38120c8.ctex::
+hide.png::CompressedTexture2D::2707864126545905503::1795927167::1796958947::1::::<><><>0<>0<>0e4527e348125ec32f531d97cd61d35c<>res://.godot/imported/hide.png-5af83ee3e45974c89657218dcc306468.ctex::
+move.png::CompressedTexture2D::8858746782290292008::1795927167::1796958947::1::::<><><>0<>0<>d0b3b9357945ac2632d02f148c5ecbb3<>res://.godot/imported/move.png-8c41b45e68a006e88d20475203e15aab.ctex::
+Open Box.png::CompressedTexture2D::4794859895590052619::1795927167::1796958947::1::::<><><>0<>0<>3a3a2ef146a535ccc29331116cb4336b<>res://.godot/imported/Open Box.png-6560952d46d16b45bcd1bdb98c004c9f.ctex::
+Open Document.png::CompressedTexture2D::1551670528750217125::1795927167::1796958947::1::::<><><>0<>0<>54049088f5b797667ac75b5e638cc9ee<>res://.godot/imported/Open Document.png-e2a4b81ec26d245f6ed9f96e6f9e80de.ctex::
+Open Letter.png::CompressedTexture2D::459328488381380157::1795927167::1796958947::1::::<><><>0<>0<>dcd1e65b70c129b6df4c00fdbdbacf91<>res://.godot/imported/Open Letter.png-392a7ef6d69c73dbc976e2e0c099f806.ctex::
+Open Menu.png::CompressedTexture2D::3440295516445213322::1795927167::1796958947::1::::<><><>0<>0<>747d838fae77b8eb3a999ce47943294a<>res://.godot/imported/Open Menu.png-5a6f2139498d98e8b62575fa701d93f3.ctex::
+plant.png::CompressedTexture2D::3481435407696867084::1795927167::1796958947::1::::<><><>0<>0<>492392ad5351279bd41b8ed2a676208f<>res://.godot/imported/plant.png-8cad8432b0ccd17a20a2127e4c2c1719.ctex::
+run.png::CompressedTexture2D::6869607350108170570::1795927167::1796958947::1::::<><><>0<>0<>50f7bcfcea98d34c75631d8636f1d8e2<>res://.godot/imported/run.png-6a6af88955a4d152fdcc210ad5a862d6.ctex::
+search.png::CompressedTexture2D::3053899581745388806::1795927167::1796958947::1::::<><><>0<>0<>94d942d3ff09f361c5001e40f0fa690b<>res://.godot/imported/search.png-368364f4624c9aec9eb5d1a193e5b054.ctex::
+::res://UI_UX/Icon/::1796958947
+apar.png::CompressedTexture2D::3971138129658991634::1795927167::1796958947::1::::<><><>0<>0<>b18caa5ae523f7e9caa6209e42e72c56<>res://.godot/imported/apar.png-edb64b5fd70fc97b159ee228cee3fd95.ctex::
+bukamata.png::CompressedTexture2D::2168435361921046519::1795927167::1796958947::1::::<><><>0<>0<>e36ad502541a1b3a3d8db8cf7822db89<>res://.godot/imported/bukamata.png-894d8085b19a122ae9a2a5af17a7e442.ctex::
+pemantik.png::CompressedTexture2D::8289534373363822021::1795927167::1796958947::1::::<><><>0<>0<>f1daeea0523792d3bbc8999760511216<>res://.godot/imported/pemantik.png-4fda7f775998e983b8f11d5f9d65471f.ctex::
+tutupmata.png::CompressedTexture2D::800010408215546712::1795927167::1796958947::1::::<><><>0<>0<>d11008dbf8a99622ba2eb6551f52c676<>res://.godot/imported/tutupmata.png-3e39439dbb28fd2710f3434171684073.ctex::
+::res://UI_UX/Item/::1796958948
+apar(item).png::CompressedTexture2D::8503700100602566269::1795927167::1796958948::1::::<><><>0<>0<>2b40adf4f2983220a6a8182a1fed806b<>res://.godot/imported/apar(item).png-d6cf751c89296d887dd06c0845ffc542.ctex::
+::res://UI_UX/Menu/::1796958948
+Tombol Keluar.png::CompressedTexture2D::8041700201939745079::1794663021::1796958948::1::::<><><>0<>0<>c441b1bdb3c77e2c3448ba1d0c392451<>res://.godot/imported/Tombol Keluar.png-b5290e6d46a65fefc8083a79ae8a0189.ctex::
+Tombol Mulai.png::CompressedTexture2D::8647471570854209258::1794663021::1796958948::1::::<><><>0<>0<>48d4311667b44577a7c1a867e9c19482<>res://.godot/imported/Tombol Mulai.png-a0df2e5b2b47f074da8084872657e1a0.ctex::
+Tombol Pengaturan.png::CompressedTexture2D::5917719561855025409::1794663021::1796958947::1::::<><><>0<>0<>8d19959836cd35817010963cc1c5ecf1<>res://.godot/imported/Tombol Pengaturan.png-2c6941689c2b42d07b875e3a8fc05f83.ctex::
+::res://UI_UX/targa(font)/::1796958947
+Targa MS Hand.ttf::FontFile::197577051938516024::1794715679::1796958947::1::::<><><>0<>0<>6042f3f9712d0ba2e336625947792238<>res://.godot/imported/Targa MS Hand.ttf-3959d236a540e9ac408165b309c717b4.fontdata::
+Targa MS.ttf::FontFile::1902369027431796128::1794715679::1796958947::1::::<><><>0<>0<>15612bcc76b12d5aa04b93b28412d4da<>res://.godot/imported/Targa MS.ttf-0af8497d81cb7c4dba5e6c4505db59fd.fontdata::
+Targa.ttf::FontFile::4676701726188848851::1794715679::1796958947::1::::<><><>0<>0<>37cc83724c4fda6978d03b4aea662635<>res://.godot/imported/Targa.ttf-0df324c1335cd04e38986f29005e2e87.fontdata::
+::res://UI_UX/tox_typewriter/::1796958947
+Read me.txt::TextFile::-1::1795521635::0::1::::<><><>0<>0<><>::
+Tox Typewriter.ttf::FontFile::3626296100909493212::1795521635::1796958947::1::::<><><>0<>0<>680f453b628c8dde7b175a9494b10356<>res://.godot/imported/Tox Typewriter.ttf-f8436ba14431f2dfb2198cb647c02855.fontdata::

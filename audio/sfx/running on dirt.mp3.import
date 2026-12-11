@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bjghbhs26ju7l"
+path="res://.godot/imported/running on dirt.mp3-eb7bbd3a21e815a6b80851b794c35710.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/running on dirt.mp3"
+dest_files=["res://.godot/imported/running on dirt.mp3-eb7bbd3a21e815a6b80851b794c35710.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

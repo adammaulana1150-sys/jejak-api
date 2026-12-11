@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cyl5yapqm7vtc"
+path="res://.godot/imported/grass 2.mp3 (long)_.mp3-d6228c9617347d2cbecefd0b6906eb8b.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/grass 2.mp3 (long)_.mp3"
+dest_files=["res://.godot/imported/grass 2.mp3 (long)_.mp3-d6228c9617347d2cbecefd0b6906eb8b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

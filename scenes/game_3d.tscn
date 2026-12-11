@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://6y5wdeuay8te"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_8r7ce"]
+
+[node name="game_3d" type="Node3D" unique_id=1644190944]
+
+[node name="MainCamera" type="Camera3D" parent="." unique_id=2052064658]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1685690200]
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=135661085]
+mesh = SubResource("PlaneMesh_8r7ce")

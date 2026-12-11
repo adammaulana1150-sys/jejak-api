@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8cyq8a4pfn56"
+path="res://.godot/imported/running in grass.mp3-cb2c7740ec5c52a577b4561b6524eb0e.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/running in grass.mp3"
+dest_files=["res://.godot/imported/running in grass.mp3-cb2c7740ec5c52a577b4561b6524eb0e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

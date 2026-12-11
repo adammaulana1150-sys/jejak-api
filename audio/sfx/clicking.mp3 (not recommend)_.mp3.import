@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://caadtregvn7m0"
+path="res://.godot/imported/clicking.mp3 (not recommend)_.mp3-6a813cbf8a6c328af701707a15ab475e.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/clicking.mp3 (not recommend)_.mp3"
+dest_files=["res://.godot/imported/clicking.mp3 (not recommend)_.mp3-6a813cbf8a6c328af701707a15ab475e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
